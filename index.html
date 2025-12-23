@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissor Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Rock Paper Scissor</h1>
+    <div class="choices ">
+        <div class="choice" id="stone">
+            <img src="./Images/stone_img.png" alt="">
+        </div>
+        <div class="choice" id="paper">
+            <img src="./Images/paper_img.png" alt="">
+        </div>
+        <div class="choice" id="scissor">
+            <img src="./Images/scissor_img.png" alt="">
+        </div>
+    </div>
+    <div class="score-board">
+        <div class="score">
+            <p id="user-score">0</p>
+            <p id = "player-name">
+                You
+            </p>
+        </div>
+        <div class="score">
+            <p>Computer</p>
+            <p id="comp-score">0</p>
+        </div>
+    </div>
+    <div class="choices ">
+        <div class="comp-choice hide" id="stone">
+            <img src="./Images/stone_comp_img.png" alt="">
+        </div>
+        <div class="comp-choice hide" id="paper">
+            <img src="./Images/paper_comp_img.webp" alt="">
+        </div>
+        <div class="comp-choice hide" id="scissor">
+            <img src="./Images/scissor_comp_img.webp" alt="">
+        </div>
+    </div>
+    <div class="msg-container">
+        <p id="msg">Play your move</p>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
